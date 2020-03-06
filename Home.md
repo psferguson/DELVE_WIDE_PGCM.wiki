@@ -7,7 +7,7 @@ Welcome to the DELVE_WIDE_PGCM wiki
 
 
 ### Updates to make for DELVE_WIDE_PGCM:
-
+* What format does data need to be in at output
 * Longer term, it'd probably be better to just pass around DELVE_Calib_expimgfileinfo_fnal.csv and have each script look up FILEPATH instead of just globbing the contents of Downloads.
 * Automating calib call:
 --------------------------
